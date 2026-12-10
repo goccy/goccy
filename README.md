@@ -28,6 +28,20 @@ I love OSS developing. Let me introduce the open software projects I have develo
   - ![GitHub stars](https://img.shields.io/github/stars/goccy/go-zetasqlite.svg?style=social&label=Stars)
 - [go-zetasql](https://github.com/goccy/go-zetasql): Go bindings for ZetaSQL
   - ![GitHub stars](https://img.shields.io/github/stars/goccy/go-zetasql.svg?style=social&label=Stars)
+- [wasmify](https://github.com/goccy/wasmify): Convert a C/C++ project into a self-contained Go package by compiling it to WebAssembly and auto-generating typed bindings
+  - ![GitHub stars](https://img.shields.io/github/stars/goccy/wasmify.svg?style=social&label=Stars)
+- [wasm2go](https://github.com/goccy/wasm2go): AOT compiler that translates a WebAssembly binary into standalone Go source code with Plan9 Assembly
+  - ![GitHub stars](https://img.shields.io/github/stars/goccy/wasm2go.svg?style=social&label=Stars)
+- [go-spidermonkey](https://github.com/goccy/go-spidermonkey): SpiderMonkey in pure Go. Run untrusted JavaScript anywhere Go runs, without cgo
+  - ![GitHub stars](https://img.shields.io/github/stars/goccy/go-spidermonkey.svg?style=social&label=Stars)
+- [go-python](https://github.com/goccy/go-python): CPython in pure Go. Embed and run Python anywhere Go runs, without cgo
+  - ![GitHub stars](https://img.shields.io/github/stars/goccy/go-python.svg?style=social&label=Stars)
+- [go-perl](https://github.com/goccy/go-perl): Perl 5 in pure Go. Embed and run Perl anywhere Go runs, without cgo
+  - ![GitHub stars](https://img.shields.io/github/stars/goccy/go-perl.svg?style=social&label=Stars)
+- [go-llama](https://github.com/goccy/go-llama): llama.cpp in pure Go
+  - ![GitHub stars](https://img.shields.io/github/stars/goccy/go-llama.svg?style=social&label=Stars)
+- [go-linux](https://github.com/goccy/go-linux): A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs and OCI container images, without cgo
+  - ![GitHub stars](https://img.shields.io/github/stars/goccy/go-linux.svg?style=social&label=Stars)
 - [tobari](https://github.com/goccy/tobari) Scoped coverage measurement tool for Go
   - ![GitHub stars](https://img.shields.io/github/stars/goccy/tobari.svg?style=social&label=Stars)
 - [kubetest](https://github.com/goccy/kubetest): A CLI for distributed execution of tasks on Kubernetes
